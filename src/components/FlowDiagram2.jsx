@@ -104,18 +104,8 @@ const graphSchema = {
       { id: 'a-r5-3', label: 'nombre', isPK: true, inherited: true },
       { id: 'a-r5-4', label: 'numSerie', isPK: true, inherited: true },
     ],
-    'r3': [
-      { id: 'a-r3-1', label: 'fecha' },
-      { id: 'a-r3-2', label: 'abolladurasVisibles' },
-      { id: 'a-r3-3', label: 'rayonesVisibles' },
-      { id: 'a-r3-4', label: 'estadoCristales' },
-    ],
     'r4': [
       { id: 'a-r4-1', label: 'informe' },
-    ],
-    'r5': [
-      { id: 'a-r5-1', label: 'fechaInicio' },
-      { id: 'a-r5-2', label: 'fechaTerminacion' },
     ],
     'r6': [
       { id: 'a-r6-1', label: 'montoAPagar' },
